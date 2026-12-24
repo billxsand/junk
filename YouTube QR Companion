@@ -3,7 +3,7 @@
 // @namespace    local.youtube-qr-companion
 // @version      1.0.0
 // @description  Shows a locally generated QR code beside the YouTube account controls.
-// @readme       This is a vibecoded Greasemonkey script that places a permanent QR code in the corner of the screen. Upon hover, the QR code expands for easy scanning.
+// @readme       This is a vibecoded Greasemonkey script that places a permanent QR code in the corner of every Youtube video page. Upon hover, the QR code expands for easy scanning.
 // @readme       Click on the QR code to open the settings toggles (Two options: Enable App URL, Include Timestamp)
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
